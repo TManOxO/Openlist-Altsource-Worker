@@ -7,6 +7,7 @@
 > **第一次安裝請看 [`INSTALL.md`](INSTALL.md)**：從確認網盤可匿名讀取、建立 Worker、貼上程式、驗證，到加進 AltStore／SideStore／BariStore／Feather／LiveContainer，一步一步都有。
 >
 > 本文則是完整的功能、設定與常見問題說明。
+>
 > 如果你沒有 Openlist ，這邊有 免費[部署 Openlist 指南](https://wiki.tmanlab.com/zh-tw/guide/Cloudflare/Worker/Openlist)
 
 ```
