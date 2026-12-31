@@ -3,7 +3,6 @@ subtitle: 可串流 可下載 + 離線收聽
 developer: Example Mods
 category: Music
 tint: #04e154
-
 ---
 
 這是一個範例介紹檔。
